@@ -23,17 +23,18 @@
 <h1>Privacy Policy &mdash; Flap &amp; Boom: Stone Age Smash</h1>
 <p class="meta"><strong>Developer:</strong> Bulads Games<br>
 <strong>Contact:</strong> <a href="mailto:buladsgames@gmail.com">buladsgames@gmail.com</a><br>
-<strong>Last updated:</strong> 28 November 2026</p>
+<strong>Last updated:</strong> 1 December 2026</p>
 
 <p>This policy explains what information the mobile game <strong>Flap &amp; Boom: Stone Age Smash</strong> ("the game")
 collects, why, and what choices you have.</p>
 
 <h2>1. Your game progress</h2>
 <p>The game saves your progress (levels, stars, gold, upgrades, purchases, settings, favourite levels and their notes)
-on your device. If you sign in to Google Play Games, a copy of this save is also kept in your Google account
-(Play Games "Saved Games"), so your progress comes back on a new phone or after reinstalling. That copy is stored by
-Google and only the game, signed in as you, can read it. We, Bulads Games, do not run any server and do not receive
-your save. You can delete the cloud copy from your Google Play Games settings.</p>
+on your device. If you sign in to Google Play Games, a copy of this save is also kept in our
+<strong>Google Firebase (Cloud Firestore)</strong> project, linked to your Play Games account, so your progress comes back
+on a new phone or after reinstalling. Only the game, signed in as you, can read or write your copy. If you used an
+earlier version that kept the copy in Play Games "Saved Games", the game reads that copy once to move it over.
+To have your cloud copy deleted, write to us (section 9).</p>
 
 <h2>2. Advertising (Google AdMob)</h2>
 <p>The game shows ads through <strong>Google AdMob</strong>. To show and measure ads, Google may collect and process:</p>
@@ -74,26 +75,32 @@ Meta's privacy policy: <a href="https://www.facebook.com/privacy/policy/">https:
 see your payment details. Google Play tells the game only whether the purchase was made, so the game can restore it.</p>
 
 <h2>6. Google Play Games (if you use it)</h2>
-<p>If you sign in to Google Play Games, the game uses your Play Games player ID and profile name, sends your era
-score totals to Google Play Games to show leaderboards (everyone and, if you allow it, your friends), and keeps the
-save copy described in section 1. This is managed by Google under its privacy policy. You can play without signing
-in; the leaderboard then shows only your own score and your progress stays only on your device.</p>
+<p>If you sign in to Google Play Games, the game uses Play Games to sign you in and to show your friends. Your
+leaderboard row is stored in our Google Firebase (Cloud Firestore) project and contains: your era score total and the
+number of levels cleared, your Play Games player ID, the portrait you picked, and &mdash; only if you allow it &mdash;
+your Play Games name and the address of your Google profile picture. If you do not allow it, you appear under a
+generated name such as "Player 4821". You can change this choice at any time from your profile card. Other signed-in
+players can see the leaderboard rows. You can play without signing in; the leaderboard then shows only your own score
+and your progress stays only on your device.</p>
 
 <h2>7. Children</h2>
 <p>The game is not directed at children under 13, and we do not knowingly collect personal information from children.
 If you believe a child has provided information, contact us and we will help remove it.</p>
 
 <h2>8. Security and retention</h2>
-<p>We do not run our own server. Information is sent encrypted to Google and Meta, which store it according to their
-own policies. We can see the analytics and ad reports they provide, not your saved game.</p>
+<p>Information is sent encrypted. Your cloud save and leaderboard row are stored in our Google Firebase project
+(Google's servers); access rules let each player write only their own data, and scores are checked for plausibility to
+stop cheating (accounts that cheat can be blocked from the leaderboard). We keep this data until you ask us to delete
+it. Analytics and advertising data are stored by Google and Meta according to their own policies; we see their reports
+about all players.</p>
 
 <h2>9. Your choices and rights</h2>
 <ul>
   <li>Withdraw or change advertising consent in the game's settings (EEA, UK, Switzerland).</li>
   <li>Reset or delete your advertising ID on your device (Android: Settings &rarr; Privacy &rarr; Ads, or Settings
       &rarr; Google &rarr; Ads). After that, ads and measurement can no longer link activity to that ID.</li>
-  <li>Ask us to delete the analytics data linked to your device, or ask any question, at
-      <a href="mailto:buladsgames@gmail.com">buladsgames@gmail.com</a>.</li>
+  <li>Ask us to delete your cloud save and leaderboard row, or the analytics data linked to your device, or ask any
+      question, at <a href="mailto:buladsgames@gmail.com">buladsgames@gmail.com</a>. We delete them by hand.</li>
 </ul>
 
 <h2>10. Changes</h2>
@@ -105,14 +112,15 @@ own policies. We can see the analytics and ad reports they provide, not your sav
 <h1>Gizlilik Politikası &mdash; Flap &amp; Boom: Stone Age Smash</h1>
 <p class="meta"><strong>Geliştirici:</strong> Bulads Games<br>
 <strong>İletişim:</strong> <a href="mailto:buladsgames@gmail.com">buladsgames@gmail.com</a><br>
-<strong>Son güncelleme:</strong> 28 Kasım 2026</p>
+<strong>Son güncelleme:</strong> 1 Aralık 2026</p>
 
 <h2>1. Oyun ilerlemeniz</h2>
 <p>İlerlemeniz (bölümler, yıldızlar, altın, yükseltmeler, satın almalar, ayarlar, favori bölümler ve notları)
-cihazınızda saklanır. Google Play Games'e giriş yaparsanız bu kaydın bir kopyası Google hesabınızda da (Play Games
-"Kayıtlı Oyunlar") tutulur; böylece yeni telefonda ya da oyunu yeniden yüklediğinizde ilerlemeniz geri gelir. Bu
-kopyayı Google saklar ve yalnızca sizin adınıza giriş yapmış oyun okuyabilir. Bulads Games'in sunucusu yoktur;
-kaydınızı almayız. Buluttaki kopyayı Google Play Games ayarlarından silebilirsiniz.</p>
+cihazınızda saklanır. Google Play Games'e giriş yaparsanız bu kaydın bir kopyası, Play Games hesabınıza bağlı olarak
+<strong>Google Firebase (Cloud Firestore)</strong> projemizde de tutulur; böylece yeni telefonda ya da oyunu yeniden
+yüklediğinizde ilerlemeniz geri gelir. Kopyanızı yalnızca sizin adınıza giriş yapmış oyun okuyup yazabilir. Kopyayı
+Play Games "Kayıtlı Oyunlar"da tutan eski bir sürümü kullandıysanız oyun o kopyayı bir kez okuyup taşır. Buluttaki
+kopyanızın silinmesi için bize yazabilirsiniz (9. bölüm).</p>
 
 <h2>2. Reklamlar (Google AdMob)</h2>
 <p>Reklam göstermek ve ölçmek için Google; reklam kimliğinizi, cihaz ve uygulama bilgilerini, IP adresinizi (ve buna
@@ -141,26 +149,33 @@ Meta gizlilik politikası: <a href="https://www.facebook.com/privacy/policy/">ht
 <p>İsteğe bağlı "Reklamları Kaldır" satın alımı Google Play üzerinden yapılır; ödeme bilgilerinizi görmeyiz.</p>
 
 <h2>6. Google Play Games</h2>
-<p>Google Play Games'e giriş yaparsanız oyun, Play Games oyuncu kimliğinizi ve profil adınızı kullanır; çağ puan
-toplamlarınızı sıralamalarda göstermek için Google Play Games'e gönderir (herkes ve izin verirseniz arkadaşlarınız) ve
-1. bölümdeki kayıt kopyasını tutar. Giriş yapmadan da oynayabilirsiniz; bu durumda sıralamada yalnızca kendi puanınız
-görünür ve ilerlemeniz yalnızca cihazınızda kalır.</p>
+<p>Google Play Games'e giriş yaparsanız oyun, girişinizi yapmak ve arkadaşlarınızı göstermek için Play Games'i
+kullanır. Sıralama satırınız Google Firebase (Cloud Firestore) projemizde tutulur ve şunları içerir: çağ puan toplamınız
+ve bitirdiğiniz bölüm sayısı, Play Games oyuncu kimliğiniz, seçtiğiniz portre ve &mdash; yalnızca izin verirseniz
+&mdash; Play Games adınız ile Google profil resminizin adresi. İzin vermezseniz "Oyuncu 4821" gibi üretilmiş bir adla
+görünürsünüz. Bu tercihi profil kartınızdan her zaman değiştirebilirsiniz. Sıralama satırlarını giriş yapmış diğer
+oyuncular görebilir. Giriş yapmadan da oynayabilirsiniz; bu durumda sıralamada yalnızca kendi puanınız görünür ve
+ilerlemeniz yalnızca cihazınızda kalır.</p>
 
 <h2>7. Çocuklar</h2>
 <p>Oyun 13 yaş altı çocuklara yönelik değildir; bilerek çocuklardan kişisel bilgi toplamayız. Bir çocuğun bilgi
 verdiğini düşünüyorsanız bize yazın, silinmesine yardım edelim.</p>
 
 <h2>8. Güvenlik ve saklama</h2>
-<p>Kendi sunucumuz yoktur. Bilgiler Google'a ve Meta'ya şifreli olarak gönderilir; onlar kendi politikalarına göre
-saklar. Biz onların verdiği analitik ve reklam raporlarını görürüz, kayıtlı oyununuzu görmeyiz.</p>
+<p>Bilgiler şifreli olarak gönderilir. Bulut kaydınız ve sıralama satırınız Google Firebase projemizde (Google'ın
+sunucularında) saklanır; erişim kuralları her oyuncunun yalnızca kendi verisini yazmasına izin verir ve hileyi önlemek
+için puanlar makul olup olmadıklarına göre denetlenir (hile yapan hesaplar sıralamadan engellenebilir). Bu verileri siz
+silinmesini isteyene kadar saklarız. Analitik ve reklam verilerini Google ve Meta kendi politikalarına göre saklar; biz
+tüm oyuncular hakkındaki raporlarını görürüz.</p>
 
 <h2>9. Seçenekleriniz ve haklarınız</h2>
 <ul>
   <li>Reklam iznini oyunun ayarlarından geri çekebilir ya da değiştirebilirsiniz (AEA, Birleşik Krallık, İsviçre).</li>
   <li>Reklam kimliğinizi cihazınızda sıfırlayabilir ya da silebilirsiniz (Android: Ayarlar &rarr; Gizlilik &rarr;
       Reklamlar ya da Ayarlar &rarr; Google &rarr; Reklamlar).</li>
-  <li>Cihazınıza bağlı analitik verilerin silinmesini istemek ya da her türlü soru için
-      <a href="mailto:buladsgames@gmail.com">buladsgames@gmail.com</a> adresine yazabilirsiniz.</li>
+  <li>Bulut kaydınızın ve sıralama satırınızın ya da cihazınıza bağlı analitik verilerin silinmesini istemek veya her
+      türlü soru için <a href="mailto:buladsgames@gmail.com">buladsgames@gmail.com</a> adresine yazabilirsiniz. Silme
+      işlemini elle yaparız.</li>
 </ul>
 
 <h2>10. Değişiklikler</h2>
